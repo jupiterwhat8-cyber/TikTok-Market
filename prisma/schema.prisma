@@ -1,0 +1,221 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  USER
+  SUPER_ADMIN
+}
+
+enum AccountStatus {
+  PENDING
+  APPROVED
+  FROZEN
+  BANNED
+}
+
+enum OrderStatus {
+  INCOMING
+  IN_PROGRESS
+  COMPLETED
+  CANCELLED
+}
+
+enum FinancialStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+enum LedgerType {
+  DEPOSIT
+  WITHDRAW
+  ORDER_FREEZE
+  ORDER_RELEASE
+  PROFIT
+  REFUND
+}
+
+model User {
+  id              String        @id @default(cuid())
+  shopName        String
+  identifier      String        @unique
+  email           String?
+  phone           String?
+  passwordHash    String
+  withdrawalPinHash String?
+  payoutAccount   String?
+  location        String
+  inviteCode      String?
+  idFrontUrl      String?
+  idBackUrl       String?
+  avatarUrl       String?
+  role            Role          @default(USER)
+  status          AccountStatus @default(PENDING)
+  availableCents  Int           @default(0)
+  frozenCents     Int           @default(0)
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+  imports         ShopProduct[]
+  orders          Order[]
+  thread          ChatThread?
+  messages        ChatMessage[]
+  deposits        Deposit[]
+  withdrawals     Withdrawal[]
+  ledger          LedgerEntry[]
+  notifications   Notification[]
+  favorites       Favorite[]
+  likes           ProductLike[]
+}
+
+model Product {
+  id             String        @id @default(cuid())
+  slug           String        @unique
+  name           String
+  category       String
+  description    String
+  imageUrl       String
+  baseCents      Int
+  compareAtCents Int?
+  badge          String?
+  specifications Json
+  variants       Json
+  likeCount      Int           @default(0)
+  imports        ShopProduct[]
+  orders         Order[]
+  favorites      Favorite[]
+  likes          ProductLike[]
+  createdAt      DateTime      @default(now())
+}
+
+model ShopProduct {
+  id          String   @id @default(cuid())
+  userId      String
+  productId   String
+  sellingCents Int
+  createdAt   DateTime @default(now())
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  product     Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  @@unique([userId, productId])
+}
+
+model Order {
+  id                   String      @id @default(cuid())
+  userId               String
+  productId            String
+  status               OrderStatus @default(INCOMING)
+  quantity             Int         @default(1)
+  variant              String?
+  buyerName            String
+  deliveryLocation     String
+  baseCents            Int
+  profitPercent        Float
+  durationSeconds      Int
+  dispatchedAt         DateTime?
+  settlesAt            DateTime?
+  completedAt          DateTime?
+  createdAt            DateTime    @default(now())
+  user                 User        @relation(fields: [userId], references: [id])
+  product              Product     @relation(fields: [productId], references: [id])
+}
+
+model ProfitTier {
+  id             String  @id @default(cuid())
+  minCents       Int
+  maxCents       Int
+  percent        Float
+  durationSeconds Int     @default(172800)
+}
+
+model Deposit {
+  id          String         @id @default(cuid())
+  userId      String
+  amountCents Int
+  receiptUrl  String
+  status      FinancialStatus @default(PENDING)
+  createdAt   DateTime       @default(now())
+  reviewedAt  DateTime?
+  user        User           @relation(fields: [userId], references: [id])
+}
+
+model Withdrawal {
+  id             String         @id @default(cuid())
+  userId         String
+  amountCents    Int
+  payoutAccount  String
+  status         FinancialStatus @default(PENDING)
+  createdAt      DateTime       @default(now())
+  reviewedAt     DateTime?
+  user           User           @relation(fields: [userId], references: [id])
+}
+
+model LedgerEntry {
+  id          String     @id @default(cuid())
+  userId      String
+  type        LedgerType
+  amountCents Int
+  description String
+  createdAt   DateTime   @default(now())
+  user        User       @relation(fields: [userId], references: [id])
+}
+
+model ChatThread {
+  id        String        @id @default(cuid())
+  userId    String        @unique
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+  user      User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  messages  ChatMessage[]
+}
+
+model ChatMessage {
+  id          String     @id @default(cuid())
+  threadId    String
+  senderId    String?
+  senderRole  Role?
+  body        String?
+  imageUrl    String?
+  system      Boolean    @default(false)
+  deliveredAt DateTime?
+  createdAt   DateTime   @default(now())
+  thread      ChatThread @relation(fields: [threadId], references: [id], onDelete: Cascade)
+  sender      User?      @relation(fields: [senderId], references: [id])
+}
+
+model Notification {
+  id        String   @id @default(cuid())
+  userId    String
+  title     String
+  body      String
+  readAt    DateTime?
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Favorite {
+  userId    String
+  productId String
+  createdAt DateTime @default(now())
+  user      User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  @@id([userId, productId])
+}
+
+model ProductLike {
+  userId    String
+  productId String
+  createdAt DateTime @default(now())
+  user      User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  @@id([userId, productId])
+}
+
+model Setting {
+  key   String @id
+  value String
+}
