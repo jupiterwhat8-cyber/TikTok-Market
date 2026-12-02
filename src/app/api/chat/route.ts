@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { requireUser } from "@/lib/auth";
 import { db } from "@/lib/db";
-import { jsonError } from "@/lib/http";
+import { errorResponse, jsonError } from "@/lib/http";
 
 export async function GET(request: NextRequest) {
   try {
@@ -14,7 +14,7 @@ export async function GET(request: NextRequest) {
     }) : [];
     return NextResponse.json({ thread: thread ? { ...thread, messages: messages.reverse() } : null });
   } catch (error) {
-    return jsonError(error instanceof Error ? error.message : "Could not load chat.", 401);
+    return errorResponse(error);
   }
 }
 
@@ -32,6 +32,6 @@ export async function POST(request: NextRequest) {
     await db.chatThread.update({ where: { id: thread.id }, data: { updatedAt: new Date() } });
     return NextResponse.json({ message }, { status: 201 });
   } catch (error) {
-    return jsonError(error instanceof Error ? error.message : "Could not send message.", 401);
+    return errorResponse(error);
   }
 }

@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { requireUser } from "@/lib/auth";
 import { db } from "@/lib/db";
-import { jsonError } from "@/lib/http";
+import { errorResponse, jsonError } from "@/lib/http";
 
 export async function GET(request: NextRequest) {
   try {
@@ -12,7 +12,7 @@ export async function GET(request: NextRequest) {
     ]);
     return NextResponse.json({ account, imports });
   } catch (error) {
-    return jsonError(error instanceof Error ? error.message : "Could not load shop.", 401);
+    return errorResponse(error);
   }
 }
 
@@ -24,6 +24,6 @@ export async function POST(request: NextRequest) {
     const account = await db.user.update({ where: { id: user.id }, data: { avatarUrl }, select: { avatarUrl: true } });
     return NextResponse.json({ account });
   } catch (error) {
-    return jsonError(error instanceof Error ? error.message : "Could not update profile.", 401);
+    return errorResponse(error);
   }
 }

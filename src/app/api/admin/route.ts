@@ -3,7 +3,7 @@ import { requireAdmin } from "@/lib/auth";
 import { db } from "@/lib/db";
 import { calculateTier, completeOrder } from "@/lib/finance";
 import { toCents } from "@/lib/money";
-import { jsonError } from "@/lib/http";
+import { errorResponse, jsonError } from "@/lib/http";
 
 export async function GET(request: NextRequest) {
   try {
@@ -47,7 +47,7 @@ export async function GET(request: NextRequest) {
     ]);
     return NextResponse.json({ stats: { userCount, pendingCount, orderCount }, tiers, paymentDetails: settings ? JSON.parse(settings.value) : null });
   } catch (error) {
-    return jsonError(error instanceof Error ? error.message : "Admin access required.", 401);
+    return errorResponse(error);
   }
 }
 
@@ -163,6 +163,6 @@ export async function POST(request: NextRequest) {
     }
     return jsonError("Unsupported admin action.");
   } catch (error) {
-    return jsonError(error instanceof Error ? error.message : "Admin action failed.");
+    return errorResponse(error);
   }
 }

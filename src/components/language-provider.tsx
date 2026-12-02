@@ -8,7 +8,14 @@ const LanguageContext = createContext<LanguageContextValue>({ language: "en", se
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
   const [language, setLanguageState] = useState("en");
-  useEffect(() => { setLanguageState(localStorage.getItem("market-language") || "en"); }, []);
+  useEffect(() => {
+    const savedLanguage = localStorage.getItem("market-language");
+    if (savedLanguage && languageNames.some(([code]) => code === savedLanguage)) setLanguageState(savedLanguage);
+  }, []);
+  useEffect(() => {
+    document.documentElement.lang = language;
+    document.documentElement.dir = language === "ar" ? "rtl" : "ltr";
+  }, [language]);
   const setLanguage = (value: string) => {
     setLanguageState(value);
     localStorage.setItem("market-language", value);

@@ -3,7 +3,7 @@ import bcrypt from "bcryptjs";
 import { requireUser } from "@/lib/auth";
 import { db } from "@/lib/db";
 import { toCents } from "@/lib/money";
-import { jsonError } from "@/lib/http";
+import { errorResponse, jsonError } from "@/lib/http";
 
 export async function GET(request: NextRequest) {
   try {
@@ -17,7 +17,7 @@ export async function GET(request: NextRequest) {
     ]);
     return NextResponse.json({ account, ledger, deposits, withdrawals, paymentDetails: settings ? JSON.parse(settings.value) : null });
   } catch (error) {
-    return jsonError(error instanceof Error ? error.message : "Could not load wallet.", 401);
+    return errorResponse(error);
   }
 }
 
@@ -64,6 +64,6 @@ export async function POST(request: NextRequest) {
     }
     return jsonError("Unsupported wallet action.");
   } catch (error) {
-    return jsonError(error instanceof Error ? error.message : "Wallet action failed.");
+    return errorResponse(error);
   }
 }

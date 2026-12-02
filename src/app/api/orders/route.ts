@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { requireUser } from "@/lib/auth";
 import { db } from "@/lib/db";
 import { completeOrder, settleDueOrders } from "@/lib/finance";
-import { jsonError } from "@/lib/http";
+import { errorResponse, jsonError } from "@/lib/http";
 
 export async function GET(request: NextRequest) {
   try {
@@ -15,7 +15,7 @@ export async function GET(request: NextRequest) {
     });
     return NextResponse.json({ orders });
   } catch (error) {
-    return jsonError(error instanceof Error ? error.message : "Could not load orders.", 401);
+    return errorResponse(error);
   }
 }
 
@@ -49,6 +49,6 @@ export async function POST(request: NextRequest) {
     });
     return NextResponse.json({ ok: true });
   } catch (error) {
-    return jsonError(error instanceof Error ? error.message : "Could not dispatch order.");
+    return errorResponse(error);
   }
 }

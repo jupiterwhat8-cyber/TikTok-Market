@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { requireUser } from "@/lib/auth";
 import { db } from "@/lib/db";
-import { jsonError } from "@/lib/http";
+import { errorResponse, jsonError } from "@/lib/http";
 
 export async function GET(request: NextRequest) {
   try {
@@ -9,7 +9,7 @@ export async function GET(request: NextRequest) {
     const notifications = await db.notification.findMany({ where: { userId: user.id }, orderBy: { createdAt: "desc" }, take: 50 });
     return NextResponse.json({ notifications });
   } catch (error) {
-    return jsonError(error instanceof Error ? error.message : "Could not load notifications.", 401);
+    return errorResponse(error);
   }
 }
 
@@ -19,6 +19,6 @@ export async function POST(request: NextRequest) {
     await db.notification.updateMany({ where: { userId: user.id, readAt: null }, data: { readAt: new Date() } });
     return NextResponse.json({ ok: true });
   } catch (error) {
-    return jsonError(error instanceof Error ? error.message : "Could not update notifications.", 401);
+    return errorResponse(error);
   }
 }
