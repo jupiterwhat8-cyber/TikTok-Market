@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Search, ShieldCheck, Sparkles } from "lucide-react";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { CatalogProduct, ProductCard } from "@/components/product-card";
 import { useLanguage } from "@/components/language-provider";
 
@@ -12,12 +12,40 @@ export default function HomePage() {
   const [products, setProducts] = useState<CatalogProduct[]>([]);
   const [category, setCategory] = useState("All");
   const [query, setQuery] = useState("");
+  const [page, setPage] = useState(1);
+  const [total, setTotal] = useState(0);
+  const [loading, setLoading] = useState(true);
   const [notice, setNotice] = useState("");
   const { t } = useLanguage();
-  useEffect(() => { fetch("/api/products").then((response) => response.json()).then((data) => setProducts(data.products ?? [])).catch(() => setNotice("Catalog could not be loaded. Please refresh.")); }, []);
-  const visible = useMemo(() => products.filter((product) =>
-    (category === "All" || product.category === category) && (!query || `${product.name} ${product.category}`.toLowerCase().includes(query.toLowerCase()))
-  ), [products, category, query]);
+  useEffect(() => {
+    const controller = new AbortController();
+    const params = new URLSearchParams({ page: String(page), category, q: query });
+    setLoading(true);
+    fetch(`/api/products?${params}`, { signal: controller.signal })
+      .then(async (response) => {
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.error);
+        setProducts((current) => page === 1 ? data.products : [...current, ...data.products]);
+        setTotal(data.pagination.total);
+        setNotice("");
+      })
+      .catch((error: unknown) => {
+        if (error instanceof Error && error.name === "AbortError") return;
+        setNotice(error instanceof Error ? error.message : "Catalog could not be loaded. Please refresh.");
+      })
+      .finally(() => { if (!controller.signal.aborted) setLoading(false); });
+    return () => controller.abort();
+  }, [category, page, query]);
+  const changeCategory = (value: string) => {
+    setCategory(value);
+    setPage(1);
+    setProducts([]);
+  };
+  const changeQuery = (value: string) => {
+    setQuery(value);
+    setPage(1);
+    setProducts([]);
+  };
   const importProduct = async (product: CatalogProduct) => {
     const response = await fetch(`/api/products/${product.slug}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "import" }) });
     const result = await response.json();
@@ -46,14 +74,16 @@ export default function HomePage() {
 
       <section id="warehouse">
         <div className="mb-5 flex flex-wrap items-end justify-between gap-4">
-          <div><p className="text-[11px] font-bold uppercase tracking-[.16em] text-[#fe2c55]">The warehouse</p><h2 className="mt-1 text-[23px] font-extrabold tracking-tight">Popular products</h2><p className="mt-1 text-[13px] text-[#7c818a]">Explore {products.length} picks ready for your storefront</p></div>
-          <label className="flex h-10 w-full items-center gap-2 rounded-xl border border-[#e9ebee] bg-white px-3 sm:w-[260px]"><Search size={16} className="text-[#8b9098]" /><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder={t("Search")} className="w-full bg-transparent text-xs outline-none" /></label>
+          <div><p className="text-[11px] font-bold uppercase tracking-[.16em] text-[#fe2c55]">The warehouse</p><h2 className="mt-1 text-[23px] font-extrabold tracking-tight">Popular products</h2><p className="mt-1 text-[13px] text-[#7c818a]">Explore {total.toLocaleString()} picks ready for your storefront</p></div>
+          <label className="flex h-10 w-full items-center gap-2 rounded-xl border border-[#e9ebee] bg-white px-3 sm:w-[260px]"><Search size={16} className="text-[#8b9098]" /><input value={query} onChange={(event) => changeQuery(event.target.value)} placeholder={t("Search")} className="w-full bg-transparent text-xs outline-none" /></label>
         </div>
         <div className="market-scrollbar mb-5 flex gap-2 overflow-auto pb-1">
-          {categories.map((item) => <button key={item} onClick={() => setCategory(item)} className={`shrink-0 rounded-full px-4 py-2 text-xs font-semibold ${category === item ? "bg-[#17191f] text-white" : "border border-[#e9ebee] bg-white text-[#777c85] hover:border-[#c5c8ce]"}`}>{item}</button>)}
+          {categories.map((item) => <button key={item} onClick={() => changeCategory(item)} className={`shrink-0 rounded-full px-4 py-2 text-xs font-semibold ${category === item ? "bg-[#17191f] text-white" : "border border-[#e9ebee] bg-white text-[#777c85] hover:border-[#c5c8ce]"}`}>{item}</button>)}
         </div>
         {notice && <div role="status" className="mb-4 rounded-xl border border-[#d1ebe1] bg-[#effaf5] px-4 py-3 text-sm font-medium text-[#08734f]">{notice}</div>}
-        {visible.length ? <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 2xl:grid-cols-5">{visible.map((product) => <ProductCard key={product.id} product={product} onImport={importProduct} />)}</div> : <div className="rounded-2xl border border-dashed border-[#d9dce1] bg-white py-16 text-center text-sm text-[#858a93]">No products match your search.</div>}
+        {products.length ? <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 2xl:grid-cols-5">{products.map((product) => <ProductCard key={product.id} product={product} onImport={importProduct} />)}</div> : !loading && <div className="rounded-2xl border border-dashed border-[#d9dce1] bg-white py-16 text-center text-sm text-[#858a93]">No products match your search.</div>}
+        {loading && <p className="py-5 text-center text-xs text-[#858a93]">Loading products...</p>}
+        {!loading && page * 24 < total && <div className="py-7 text-center"><button onClick={() => setPage((current) => current + 1)} className="rounded-xl border border-[#e2e4e8] bg-white px-5 py-3 text-xs font-bold hover:bg-[#f4f5f6]">Load more products</button></div>}
       </section>
     </div>
   );

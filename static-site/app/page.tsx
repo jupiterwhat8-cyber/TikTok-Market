@@ -1,13 +1,6 @@
-const products = [
-  { name: "Nova X Pro Smartphone", category: "Electronics", price: "$899", image: "photo-1511707171634-5f897ff02aa9", badge: "Bestseller" },
-  { name: "Aero ANC Wireless Headphones", category: "Electronics", price: "$129", image: "photo-1505740420928-5e560c06d30e", badge: "Top rated" },
-  { name: "Smart Fitness Watch", category: "Watches", price: "$89", image: "photo-1523275335684-37898b6baf30", badge: "Popular" },
-  { name: "Everyday Canvas Backpack", category: "Bags", price: "$49", image: "photo-1553062407-98eeb64c6a62", badge: "Bestseller" },
-  { name: "Hydrating Skin Care Set", category: "Beauty", price: "$39", image: "photo-1608248543803-ba4f8c70ae0b", badge: "New" },
-  { name: "Ceramic Air Fryer 6L", category: "Home Appliances", price: "$129", image: "photo-1585515656973-4f2eadef8bce", badge: "Warehouse pick" },
-  { name: "ProBook 14 Laptop", category: "Electronics", price: "$1,299", image: "photo-1496181133206-80ce9b88a853", badge: "Premium" },
-  { name: "Classic Chronograph Watch", category: "Watches", price: "$189", image: "photo-1524805444758-089113d48a6d", badge: "New" },
-];
+import products from "./catalog-preview.json";
+
+const money = (cents: number) => new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(cents / 100);
 
 export default function PagesShowcase() {
   return (
@@ -39,10 +32,10 @@ export default function PagesShowcase() {
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
             {products.map((product) => <article key={product.name} className="overflow-hidden rounded-2xl border border-[#eceef1] bg-white">
               <div className="relative aspect-[1.12/1] bg-[#f1f2f4]">
-                <img src={`https://images.unsplash.com/${product.image}?auto=format&fit=crop&w=700&q=80`} alt={product.name} loading="lazy" className="h-full w-full object-cover" />
+                <img src={`/TikTok-Market/catalog/${product.image}`} alt={product.name} loading="lazy" className="h-full w-full object-cover" />
                 <span className="absolute left-2 top-2 rounded-md bg-white/95 px-2 py-1 text-[9px] font-bold">{product.badge}</span>
               </div>
-              <div className="p-3 sm:p-4"><p className="text-[9px] font-semibold uppercase tracking-wide text-[#8b9099]">{product.category}</p><h3 className="mt-1.5 min-h-10 text-xs font-bold leading-5 sm:text-sm">{product.name}</h3><p className="mt-2 text-base font-extrabold">{product.price}</p></div>
+              <div className="p-3 sm:p-4"><p className="text-[9px] font-semibold uppercase tracking-wide text-[#8b9099]">{product.category}</p><h3 className="mt-1.5 min-h-10 text-xs font-bold leading-5 sm:text-sm">{product.name}</h3><p className="mt-2 text-base font-extrabold">{money(product.baseCents)}</p><a href={product.sourceUrl} target="_blank" rel="noreferrer" className="mt-2 inline-block text-[10px] text-[#777c85] underline underline-offset-2">Illustrative photo by {product.photographer} on Unsplash</a></div>
             </article>)}
           </div>
         </section>

@@ -9,6 +9,8 @@ export type CatalogProduct = {
   category: string;
   description: string;
   imageUrl: string;
+  imageSourceUrl: string | null;
+  imagePhotographer: string | null;
   baseCents: number;
   compareAtCents: number | null;
   badge: string | null;
@@ -46,6 +48,7 @@ export function ProductCard({ product, onImport }: { product: CatalogProduct; on
           <span className="text-[16px] font-extrabold">{money(product.baseCents)}</span>
           {product.compareAtCents && <span className="pb-0.5 text-[11px] text-[#a1a5ad] line-through">{money(product.compareAtCents)}</span>}
         </div>
+        {product.imageSourceUrl && product.imagePhotographer && <a href={product.imageSourceUrl} target="_blank" rel="noreferrer" className="mt-1 block truncate text-[9px] text-[#8b9099] underline underline-offset-2">Illustrative photo · {product.imagePhotographer}</a>}
         {onImport && <button onClick={() => onImport(product)} className="mt-3 w-full rounded-lg border border-[#ffd4dd] bg-[#fff5f7] py-2 text-xs font-bold text-[#e72b50] hover:bg-[#fe2c55] hover:text-white">Add to my shop</button>}
       </div>
     </article>

@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Nova X Pro Smartphone",
+    "category": "Electronics",
+    "baseCents": 89900,
+    "image": "photo-00001.jpg",
+    "badge": "Bestseller",
+    "photographer": "Jakub Żerdzicki",
+    "sourceUrl": "https://unsplash.com/photos/person-holding-a-blank-screen-smartphone-indoors-08TJqR3mSrE"
+  },
+  {
+    "name": "Aero ANC Wireless Headphones",
+    "category": "Electronics",
+    "baseCents": 12900,
+    "image": "photo-00002.jpg",
+    "badge": "Top rated",
+    "photographer": "Kamran Abdullayev",
+    "sourceUrl": "https://unsplash.com/photos/a-pair-of-headphones-floating-in-the-air-TpDhqQCWY0s"
+  },
+  {
+    "name": "Smart Fitness Watch",
+    "category": "Watches",
+    "baseCents": 8900,
+    "image": "photo-00009.jpg",
+    "badge": "Bestseller",
+    "photographer": "Sandeep Swarnkar",
+    "sourceUrl": "https://unsplash.com/photos/gold-and-silver-round-analog-watch-pNKr3rUqM6U"
+  },
+  {
+    "name": "Everyday Leather Backpack",
+    "category": "Bags",
+    "baseCents": 4900,
+    "image": "photo-00014.jpg",
+    "badge": "Bestseller",
+    "photographer": "Wiser by the Mile",
+    "sourceUrl": "https://unsplash.com/photos/black-and-brown-backpack-on-white-textile-1Frndjy7tkM"
+  },
+  {
+    "name": "Hydrating Skin Care Set",
+    "category": "Beauty",
+    "baseCents": 3900,
+    "image": "photo-00018.jpg",
+    "badge": "Popular",
+    "photographer": "Sufyan",
+    "sourceUrl": "https://unsplash.com/photos/a-pink-tube-next-to-two-white-containers-sBjbXysTN5I"
+  },
+  {
+    "name": "Pour-over Coffee Maker Set",
+    "category": "Home Appliances",
+    "baseCents": 8900,
+    "image": "photo-00023.jpg",
+    "badge": "Bestseller",
+    "photographer": "Lera Ginzburg",
+    "sourceUrl": "https://unsplash.com/photos/pour-over-coffee-maker-and-kettle-on-table-CvmuGZvg36I"
+  },
+  {
+    "name": "14-inch Work Laptop",
+    "category": "Electronics",
+    "baseCents": 129900,
+    "image": "photo-00004.jpg",
+    "badge": "Premium",
+    "photographer": "Devin Pickell",
+    "sourceUrl": "https://unsplash.com/photos/black-and-gray-laptop-computer-p0UwQ-Wd8TM"
+  },
+  {
+    "name": "Classic Chronograph Watch",
+    "category": "Watches",
+    "baseCents": 18900,
+    "image": "photo-00010.jpg",
+    "badge": "New",
+    "photographer": "YASH18",
+    "sourceUrl": "https://unsplash.com/photos/a-silver-and-black-watch-with-a-blue-face-qlucmmJ-Cbw"
+  }
+]

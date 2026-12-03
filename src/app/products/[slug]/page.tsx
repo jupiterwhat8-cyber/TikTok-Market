@@ -57,6 +57,7 @@ export default function ProductDetailPage() {
           <h1 className="mt-3 text-[26px] font-extrabold leading-tight tracking-tight">{product.name}</h1>
           <div className="mt-4 flex items-center gap-3"><strong className="text-[27px]">{money(product.baseCents)}</strong>{product.compareAtCents && <span className="text-sm text-[#a2a5ab] line-through">{money(product.compareAtCents)}</span>}</div>
           <p className="mt-4 text-sm leading-6 text-[#70757f]">{product.description}</p>
+          {product.imageSourceUrl && product.imagePhotographer && <p className="mt-3 text-[11px] text-[#858a93]">Illustrative photo by <a href={product.imageSourceUrl} target="_blank" rel="noreferrer" className="font-semibold underline underline-offset-2">{product.imagePhotographer}</a> on Unsplash · <a href="https://unsplash.com/license" target="_blank" rel="noreferrer" className="underline underline-offset-2">Unsplash License</a></p>}
           <div className="mt-5 rounded-xl bg-[#f8f9fa] p-4">
             <h2 className="text-xs font-bold">Product details</h2>
             <dl className="mt-3 space-y-2">{Object.entries(product.specifications ?? {}).map(([key, value]) => <div key={key} className="flex justify-between gap-3 border-b border-[#eaeced] pb-2 text-xs last:border-0 last:pb-0"><dt className="text-[#81858d]">{key}</dt><dd className="text-right font-semibold">{value}</dd></div>)}</dl>

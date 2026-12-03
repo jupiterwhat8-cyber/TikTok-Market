@@ -80,6 +80,9 @@ model Product {
   category       String
   description    String
   imageUrl       String
+  imageSourceUrl String?
+  imagePhotographer String?
+  imageLicense   String?
   baseCents      Int
   compareAtCents Int?
   badge          String?

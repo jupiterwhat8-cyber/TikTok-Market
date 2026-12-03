@@ -28,8 +28,10 @@ The seed stores a bcrypt hash, not the password. Change the seeded credentials b
 - `npm run db:push` applies the current Prisma schema to the configured database.
 - `npm run db:seed` seeds the administrator, catalog, profit tiers, and payment settings.
 - `npm run db:setup` runs schema setup and the seed script.
+- `npm run images:generate` downloads the pinned, non-premium Unsplash product photographs and writes their attribution and catalog manifest.
+- `npm run images:verify` checks the photo count, JPEG signatures, source attribution, catalog mapping, and SHA-256 uniqueness.
 - `npm run build` generates the client and builds the production app.
-- `npm run build:pages` builds the isolated static catalog preview in `static-site/out` for GitHub Pages.
+- `npm run build:pages` verifies and builds the isolated static catalog preview, then copies the complete image catalog to `static-site/out` for GitHub Pages.
 - `npm start` starts the production server.
 
 The default Prisma datasource is SQLite. To use PostgreSQL, change the datasource provider in `prisma/schema.prisma` to `postgresql`, update `DATABASE_URL`, and generate/apply the schema using your deployment migration process.
@@ -46,4 +48,4 @@ The default Prisma datasource is SQLite. To use PostgreSQL, change the datasourc
 
 ## Deployment notes
 
-GitHub Pages publishes a separate, static catalog preview from `static-site` to `https://jupiterwhat8-cyber.github.io/TikTok-Market/`; the workflow deploys on pushes to `main`. Enable **Settings → Pages → Build and deployment → GitHub Actions** in the repository. Pages cannot host the full seller application, APIs, SQLite database, uploads, chat, or settlement worker. For the complete service, run the root Next.js app on a persistent Node.js host. Uploads are stored under `public/uploads`, so this configuration is intended for a persistent host with a writable filesystem. For multi-instance/serverless production, use private object storage and a shared job/cron worker instead of local files and the in-process timer. Payment instructions and approvals are manual; connect a compliant payment provider before handling real funds. Configure HTTPS, rotate the seeded admin password and session secret, and complete legal, privacy, KYC, and financial compliance review before public launch.
+GitHub Pages publishes a separate, static catalog preview from `static-site` to `https://jupiterwhat8-cyber.github.io/TikTok-Market/`; the workflow deploys on pushes to `main`. Enable **Settings → Pages → Build and deployment → GitHub Actions** in the repository. The Pages export includes the 36 curated product photographs and source credits, but Pages cannot host the full seller application, APIs, SQLite database, uploads, chat, or settlement worker. For the complete service, run the root Next.js app on a persistent Node.js host. Uploads are stored under `public/uploads`, so this configuration is intended for a persistent host with a writable filesystem. For multi-instance/serverless production, use private object storage and a shared job/cron worker instead of local files and the in-process timer. Payment instructions and approvals are manual; connect a compliant payment provider before handling real funds. Configure HTTPS, rotate the seeded admin password and session secret, and complete legal, privacy, KYC, and financial compliance review before public launch.

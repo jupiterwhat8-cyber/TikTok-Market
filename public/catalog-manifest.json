@@ -1,0 +1,1118 @@
+[
+  {
+    "sku": "TM-00001",
+    "slug": "smartphone",
+    "legacySlug": "smartphone",
+    "name": "Nova X Pro Smartphone",
+    "category": "Electronics",
+    "description": "Nova X Pro Smartphone is a warehouse-selected electronics item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00001.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/person-holding-a-blank-screen-smartphone-indoors-08TJqR3mSrE",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1764831138635-35873bdd671e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Jakub Żerdzicki",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "08TJqR3mSrE",
+    "sourceAlt": "Person holding a blank screen smartphone indoors",
+    "baseCents": 89900,
+    "compareAtCents": 109900,
+    "badge": "Bestseller",
+    "specifications": {
+      "Catalog SKU": "TM-00001",
+      "Category": "Electronics"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00002",
+    "slug": "headphones",
+    "legacySlug": "headphones",
+    "name": "Aero ANC Wireless Headphones",
+    "category": "Electronics",
+    "description": "Aero ANC Wireless Headphones is a warehouse-selected electronics item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00002.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/a-pair-of-headphones-floating-in-the-air-TpDhqQCWY0s",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1737291937135-3a0fcb5e0c44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Kamran Abdullayev",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "TpDhqQCWY0s",
+    "sourceAlt": "A pair of headphones floating in the air",
+    "baseCents": 12900,
+    "compareAtCents": 19900,
+    "badge": "Top rated",
+    "specifications": {
+      "Catalog SKU": "TM-00002",
+      "Category": "Electronics"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00003",
+    "slug": "smart-tv",
+    "legacySlug": "smart-tv",
+    "name": "4K Ultra HD Smart TV 55-inch",
+    "category": "Electronics",
+    "description": "4K Ultra HD Smart TV 55-inch is a warehouse-selected electronics item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00003.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/turned-on-flat-screen-television-EOQhsfFBhRk",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Glenn Carstens-Peters",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "EOQhsfFBhRk",
+    "sourceAlt": "turned-on flat screen television",
+    "baseCents": 54900,
+    "compareAtCents": 69900,
+    "badge": "Deal",
+    "specifications": {
+      "Catalog SKU": "TM-00003",
+      "Category": "Electronics"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00004",
+    "slug": "laptop",
+    "legacySlug": "laptop",
+    "name": "14-inch Work Laptop",
+    "category": "Electronics",
+    "description": "14-inch Work Laptop is a warehouse-selected electronics item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00004.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/black-and-gray-laptop-computer-p0UwQ-Wd8TM",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1597672996375-4d21cad0cbb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Devin Pickell",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "p0UwQ-Wd8TM",
+    "sourceAlt": "black and gray laptop computer",
+    "baseCents": 129900,
+    "compareAtCents": 149900,
+    "badge": "Premium",
+    "specifications": {
+      "Catalog SKU": "TM-00004",
+      "Category": "Electronics"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00005",
+    "slug": "speaker",
+    "legacySlug": "speaker",
+    "name": "Mini Portable Bluetooth Speaker",
+    "category": "Electronics",
+    "description": "Mini Portable Bluetooth Speaker is a warehouse-selected electronics item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00005.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/oval-grey-portable-speaker-on-white-surface--WB52caEpmI",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1547052178-7f2c5a20c332?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Lynda Sanchez",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "-WB52caEpmI",
+    "sourceAlt": "oval grey portable speaker on white surface",
+    "baseCents": 3900,
+    "compareAtCents": 5900,
+    "badge": "Popular",
+    "specifications": {
+      "Catalog SKU": "TM-00005",
+      "Category": "Electronics"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00006",
+    "slug": "usb-hub",
+    "legacySlug": "usb-hub",
+    "name": "8-in-1 USB-C Hub",
+    "category": "Electronics",
+    "description": "8-in-1 USB-C Hub is a warehouse-selected electronics item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00006.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/black-usb-hub-with-seven-ports-and-switches-XxvKhAUs2PA",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1760376789487-994070337c76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Barry A",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "XxvKhAUs2PA",
+    "sourceAlt": "Black usb hub with seven ports and switches",
+    "baseCents": 2900,
+    "compareAtCents": 4900,
+    "badge": "Deal",
+    "specifications": {
+      "Catalog SKU": "TM-00006",
+      "Category": "Electronics"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00007",
+    "slug": "camera",
+    "legacySlug": "camera",
+    "name": "Mirrorless Creator Camera",
+    "category": "Electronics",
+    "description": "Mirrorless Creator Camera is a warehouse-selected electronics item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00007.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/black-and-silver-camera-on-brown-book-yI-XIxbPg4Q",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1598187776768-8c63b8885c4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Debby Hudson",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "yI-XIxbPg4Q",
+    "sourceAlt": "black and silver camera on brown book",
+    "baseCents": 849900,
+    "compareAtCents": 899900,
+    "badge": "Premium",
+    "specifications": {
+      "Catalog SKU": "TM-00007",
+      "Category": "Electronics"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00008",
+    "slug": "charger",
+    "legacySlug": "charger",
+    "name": "Wireless Charging Pad",
+    "category": "Electronics",
+    "description": "Wireless Charging Pad is a warehouse-selected electronics item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00008.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/white-charger-adapter-on-brown-wooden-table-WM5dFDWVrm8",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1627886107121-b7daaede3974?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Mike Winkler",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "WM5dFDWVrm8",
+    "sourceAlt": "white charger adapter on brown wooden table",
+    "baseCents": 1500,
+    "compareAtCents": 2500,
+    "badge": "Value pick",
+    "specifications": {
+      "Catalog SKU": "TM-00008",
+      "Category": "Electronics"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00009",
+    "slug": "watch",
+    "legacySlug": "watch",
+    "name": "Smart Fitness Watch",
+    "category": "Watches",
+    "description": "Smart Fitness Watch is a warehouse-selected watches item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00009.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/gold-and-silver-round-analog-watch-pNKr3rUqM6U",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1610888968213-4f6d2c068108?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Sandeep Swarnkar",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "pNKr3rUqM6U",
+    "sourceAlt": "gold and silver round analog watch",
+    "baseCents": 8900,
+    "compareAtCents": 12900,
+    "badge": "Bestseller",
+    "specifications": {
+      "Catalog SKU": "TM-00009",
+      "Category": "Watches"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00010",
+    "slug": "chronograph",
+    "legacySlug": "chronograph",
+    "name": "Classic Chronograph Watch",
+    "category": "Watches",
+    "description": "Classic Chronograph Watch is a warehouse-selected watches item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00010.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/a-silver-and-black-watch-with-a-blue-face-qlucmmJ-Cbw",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1764243910471-4161c42fd29c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "YASH18",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "qlucmmJ-Cbw",
+    "sourceAlt": "A silver and black watch with a blue face",
+    "baseCents": 18900,
+    "compareAtCents": 24900,
+    "badge": "New",
+    "specifications": {
+      "Catalog SKU": "TM-00010",
+      "Category": "Watches"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00011",
+    "slug": "mesh-watch",
+    "legacySlug": "mesh-watch",
+    "name": "Minimalist Mesh Watch",
+    "category": "Watches",
+    "description": "Minimalist Mesh Watch is a warehouse-selected watches item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00011.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/gold-wristwatch-in-green-fabric-bIrg1AJ7wvw",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1786284685098-4f761bd9b160?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Suhas Hanjar",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "bIrg1AJ7wvw",
+    "sourceAlt": "A gold-tone wristwatch with a black face nestled in folds of green fabric",
+    "baseCents": 6900,
+    "compareAtCents": 9900,
+    "badge": "Popular",
+    "specifications": {
+      "Catalog SKU": "TM-00011",
+      "Category": "Watches"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00012",
+    "slug": "kids-watch",
+    "legacySlug": "kids-watch",
+    "name": "Kids GPS Smart Watch",
+    "category": "Watches",
+    "description": "Kids GPS Smart Watch is a warehouse-selected watches item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00012.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/close-up-of-a-mans-wrist-wearing-a-watch-h-fSN9vtHdg",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1778088651812-636b0780f0dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Miom _0326",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "h-fSN9vtHdg",
+    "sourceAlt": "Close-up of a man's wrist wearing a watch",
+    "baseCents": 7900,
+    "compareAtCents": 10900,
+    "badge": "Top rated",
+    "specifications": {
+      "Catalog SKU": "TM-00012",
+      "Category": "Watches"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00013",
+    "slug": "duffel",
+    "legacySlug": "duffel",
+    "name": "Leather Weekender Duffel",
+    "category": "Bags",
+    "description": "Leather Weekender Duffel is a warehouse-selected bags item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00013.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/a-brown-bag-sits-on-stone-steps-outside-a-building-7vRbOLuM9i0",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1781514041306-489a8d346265?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Anton Tseiko",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "7vRbOLuM9i0",
+    "sourceAlt": "A brown bag sits on stone steps outside a building",
+    "baseCents": 15900,
+    "compareAtCents": 22900,
+    "badge": "Premium",
+    "specifications": {
+      "Catalog SKU": "TM-00013",
+      "Category": "Bags"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00014",
+    "slug": "backpack",
+    "legacySlug": "backpack",
+    "name": "Everyday Leather Backpack",
+    "category": "Bags",
+    "description": "Everyday Leather Backpack is a warehouse-selected bags item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00014.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/black-and-brown-backpack-on-white-textile-1Frndjy7tkM",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1622560481156-01fc7e1693e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Wiser by the Mile",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "1Frndjy7tkM",
+    "sourceAlt": "black and brown backpack on white textile",
+    "baseCents": 4900,
+    "compareAtCents": 7900,
+    "badge": "Bestseller",
+    "specifications": {
+      "Catalog SKU": "TM-00014",
+      "Category": "Bags"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00015",
+    "slug": "sling",
+    "legacySlug": "sling",
+    "name": "Crossbody Travel Sling",
+    "category": "Bags",
+    "description": "Crossbody Travel Sling is a warehouse-selected bags item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00015.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/black-leather-sling-bag-on-brown-wooden-round-table-BnG4KWAzt9c",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1603219527847-24c87f552a77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Alexandr Sadkov",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "BnG4KWAzt9c",
+    "sourceAlt": "black leather sling bag on brown wooden round table",
+    "baseCents": 2900,
+    "compareAtCents": 4500,
+    "badge": "Deal",
+    "specifications": {
+      "Catalog SKU": "TM-00015",
+      "Category": "Bags"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00016",
+    "slug": "tote",
+    "legacySlug": "tote",
+    "name": "Structured Tote Bag",
+    "category": "Bags",
+    "description": "Structured Tote Bag is a warehouse-selected bags item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00016.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/brown-tote-bag-on-white-surface--zBSu3rYjNs",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1535981444082-2a5dc0548ef3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Mel Poole",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "-zBSu3rYjNs",
+    "sourceAlt": "brown tote bag on white surface",
+    "baseCents": 5900,
+    "compareAtCents": 8900,
+    "badge": "New",
+    "specifications": {
+      "Catalog SKU": "TM-00016",
+      "Category": "Bags"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00017",
+    "slug": "suitcase",
+    "legacySlug": "suitcase",
+    "name": "Carry-on Spinner Suitcase",
+    "category": "Bags",
+    "description": "Carry-on Spinner Suitcase is a warehouse-selected bags item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00017.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/a-blue-suitcase-sitting-on-top-of-a-wooden-floor-166umbWL6Ec",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1670888664952-efff442ec0d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "American Green Travel",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "166umbWL6Ec",
+    "sourceAlt": "a blue suitcase sitting on top of a wooden floor",
+    "baseCents": 19900,
+    "compareAtCents": 25900,
+    "badge": "Top rated",
+    "specifications": {
+      "Catalog SKU": "TM-00017",
+      "Category": "Bags"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00018",
+    "slug": "skincare",
+    "legacySlug": "skincare",
+    "name": "Hydrating Skin Care Set",
+    "category": "Beauty",
+    "description": "Hydrating Skin Care Set is a warehouse-selected beauty item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00018.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/a-pink-tube-next-to-two-white-containers-sBjbXysTN5I",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1649005203762-8bbd673468dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Sufyan",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "sBjbXysTN5I",
+    "sourceAlt": "a pink tube next to two white containers",
+    "baseCents": 3900,
+    "compareAtCents": 5900,
+    "badge": "Popular",
+    "specifications": {
+      "Catalog SKU": "TM-00018",
+      "Category": "Beauty"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00019",
+    "slug": "serum",
+    "legacySlug": "serum",
+    "name": "Vitamin C Brightening Serum",
+    "category": "Beauty",
+    "description": "Vitamin C Brightening Serum is a warehouse-selected beauty item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00019.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/white-plastic-bottle-on-white-table-LI8yw0qVrX0",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1591884806902-a5dcb0e1640e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Birgith Roosipuu",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "LI8yw0qVrX0",
+    "sourceAlt": "white plastic bottle on white table",
+    "baseCents": 1800,
+    "compareAtCents": 2900,
+    "badge": "Bestseller",
+    "specifications": {
+      "Catalog SKU": "TM-00019",
+      "Category": "Beauty"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00020",
+    "slug": "hair-dryer",
+    "legacySlug": "hair-dryer",
+    "name": "Professional Hair Dryer",
+    "category": "Beauty",
+    "description": "Professional Hair Dryer is a warehouse-selected beauty item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00020.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/a-black-hair-dryer-with-a-red-light-on-it-O4rT7zAi4ro",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1727364438136-6edc10ef0a52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Shubham Dhage",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "O4rT7zAi4ro",
+    "sourceAlt": "A black hair dryer with a red light on it",
+    "baseCents": 7900,
+    "compareAtCents": 10900,
+    "badge": "Deal",
+    "specifications": {
+      "Catalog SKU": "TM-00020",
+      "Category": "Beauty"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00021",
+    "slug": "makeup",
+    "legacySlug": "makeup",
+    "name": "Silk Finish Makeup Kit",
+    "category": "Beauty",
+    "description": "Silk Finish Makeup Kit is a warehouse-selected beauty item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00021.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/black-make-up-brush-on-white-surface-iYMB6861CjQ",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1610545935652-150729f94aad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Laura Chouette",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "iYMB6861CjQ",
+    "sourceAlt": "black make up brush on white surface",
+    "baseCents": 4900,
+    "compareAtCents": 6900,
+    "badge": "New",
+    "specifications": {
+      "Catalog SKU": "TM-00021",
+      "Category": "Beauty"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00022",
+    "slug": "sunscreen",
+    "legacySlug": "sunscreen",
+    "name": "Daily Mineral Sunscreen SPF50",
+    "category": "Beauty",
+    "description": "Daily Mineral Sunscreen SPF50 is a warehouse-selected beauty item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00022.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/a-tube-of-cream-sitting-on-top-of-a-table-Xp0bTCLD07k",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1712168044214-f5a272c23a5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Point Normal",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "Xp0bTCLD07k",
+    "sourceAlt": "a tube of cream sitting on top of a table",
+    "baseCents": 1500,
+    "compareAtCents": 2200,
+    "badge": "Top rated",
+    "specifications": {
+      "Catalog SKU": "TM-00022",
+      "Category": "Beauty"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00023",
+    "slug": "pour-over-coffee-set",
+    "legacySlug": "air-fryer",
+    "name": "Pour-over Coffee Maker Set",
+    "category": "Home Appliances",
+    "description": "Pour-over Coffee Maker Set is a warehouse-selected home appliances item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00023.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/pour-over-coffee-maker-and-kettle-on-table-CvmuGZvg36I",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1768674150936-1d2044ba32d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Lera Ginzburg",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "CvmuGZvg36I",
+    "sourceAlt": "Pour-over coffee maker and kettle on table",
+    "baseCents": 8900,
+    "compareAtCents": 12900,
+    "badge": "Bestseller",
+    "specifications": {
+      "Catalog SKU": "TM-00023",
+      "Category": "Home Appliances"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00024",
+    "slug": "robot-vacuum",
+    "legacySlug": "robot-vacuum",
+    "name": "Robot Vacuum with Mapping",
+    "category": "Home Appliances",
+    "description": "Robot Vacuum with Mapping is a warehouse-selected home appliances item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00024.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/black-and-white-round-device-YiLArpymKoA",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1603618090561-412154b4bd1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Denny Müller",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "YiLArpymKoA",
+    "sourceAlt": "black and white round device",
+    "baseCents": 39900,
+    "compareAtCents": 49900,
+    "badge": "Premium",
+    "specifications": {
+      "Catalog SKU": "TM-00024",
+      "Category": "Home Appliances"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00025",
+    "slug": "french-press",
+    "legacySlug": "espresso",
+    "name": "French Press Coffee Maker",
+    "category": "Home Appliances",
+    "description": "French Press Coffee Maker is a warehouse-selected home appliances item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00025.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/gray-steel-french-press-beside-white-ceramic-mug-L2fIzTignHk",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1576183336106-ee031acfba9f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Elesban Landero Berriozábal",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "L2fIzTignHk",
+    "sourceAlt": "gray steel French press beside white ceramic mug",
+    "baseCents": 4900,
+    "compareAtCents": 7900,
+    "badge": "Popular",
+    "specifications": {
+      "Catalog SKU": "TM-00025",
+      "Category": "Home Appliances"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00026",
+    "slug": "air-purifier",
+    "legacySlug": "air-purifier",
+    "name": "Quiet Air Purifier",
+    "category": "Home Appliances",
+    "description": "Quiet Air Purifier is a warehouse-selected home appliances item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00026.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/rectangular-white-device-_Ib-JulMgzo",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1436473849883-bb3464c23e93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Álvaro Bernal",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "_Ib-JulMgzo",
+    "sourceAlt": "rectangular white device",
+    "baseCents": 18900,
+    "compareAtCents": 24900,
+    "badge": "Top rated",
+    "specifications": {
+      "Catalog SKU": "TM-00026",
+      "Category": "Home Appliances"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00027",
+    "slug": "blender",
+    "legacySlug": "blender",
+    "name": "Compact Countertop Blender",
+    "category": "Home Appliances",
+    "description": "Compact Countertop Blender is a warehouse-selected home appliances item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00027.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/a-blender-sitting-on-top-of-a-kitchen-counter-O78kGuS079Y",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1654064754916-e3edeb09c042?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "dada design",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "O78kGuS079Y",
+    "sourceAlt": "a blender sitting on top of a kitchen counter",
+    "baseCents": 5900,
+    "compareAtCents": 8500,
+    "badge": "Deal",
+    "specifications": {
+      "Catalog SKU": "TM-00027",
+      "Category": "Home Appliances"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00028",
+    "slug": "desk-lamp",
+    "legacySlug": "desk-lamp",
+    "name": "Smart LED Desk Lamp",
+    "category": "Home Appliances",
+    "description": "Smart LED Desk Lamp is a warehouse-selected home appliances item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00028.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/white-table-lamp-mNXTZu7AeGA",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1570974802254-4b0ad1a755f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Brina Blum",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "mNXTZu7AeGA",
+    "sourceAlt": "white table lamp",
+    "baseCents": 2900,
+    "compareAtCents": 4200,
+    "badge": "Value pick",
+    "specifications": {
+      "Catalog SKU": "TM-00028",
+      "Category": "Home Appliances"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00029",
+    "slug": "power-bank",
+    "legacySlug": "power-station",
+    "name": "20,000mAh USB Power Bank",
+    "category": "Electronics",
+    "description": "20,000mAh USB Power Bank is a warehouse-selected electronics item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00029.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/black-power-bank-near-computer-keyboard-BqN2QFHHD3o",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1564286026955-f99cc4461718?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "I'M ZION",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "BqN2QFHHD3o",
+    "sourceAlt": "black power bank near computer keyboard",
+    "baseCents": 4999,
+    "compareAtCents": 7999,
+    "badge": "Premium",
+    "specifications": {
+      "Catalog SKU": "TM-00029",
+      "Category": "Electronics"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00030",
+    "slug": "camera-lens-kit",
+    "legacySlug": "action-camera",
+    "name": "Mirrorless Camera Lens",
+    "category": "Electronics",
+    "description": "Mirrorless Camera Lens is a warehouse-selected electronics item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00030.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/black-and-silver-camera-lens-CSgd2GH0d-8",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1607874696789-21ed61655554?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Daniel",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "CSgd2GH0d-8",
+    "sourceAlt": "black and silver camera lens",
+    "baseCents": 29900,
+    "compareAtCents": 37900,
+    "badge": "Deal",
+    "specifications": {
+      "Catalog SKU": "TM-00030",
+      "Category": "Electronics"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00031",
+    "slug": "earbuds",
+    "legacySlug": "earbuds",
+    "name": "Premium Noise-isolating Earbuds",
+    "category": "Electronics",
+    "description": "Premium Noise-isolating Earbuds is a warehouse-selected electronics item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00031.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/black-and-gray-bluetooth-earbuds-YwJGDLKOE48",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "TheRegisti",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "YwJGDLKOE48",
+    "sourceAlt": "black and gray bluetooth earbuds",
+    "baseCents": 8900,
+    "compareAtCents": 12900,
+    "badge": "Bestseller",
+    "specifications": {
+      "Catalog SKU": "TM-00031",
+      "Category": "Electronics"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00032",
+    "slug": "cookware",
+    "legacySlug": "cookware",
+    "name": "Stainless Steel Cookware Set",
+    "category": "Home Appliances",
+    "description": "Stainless Steel Cookware Set is a warehouse-selected home appliances item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00032.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/two-pots-sit-on-a-stove-aigvwBXl2nI",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1742138003126-ecc95702d99b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Egor Myznik",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "aigvwBXl2nI",
+    "sourceAlt": "Two pots sit on a stove",
+    "baseCents": 14900,
+    "compareAtCents": 19900,
+    "badge": "Popular",
+    "specifications": {
+      "Catalog SKU": "TM-00032",
+      "Category": "Home Appliances"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00033",
+    "slug": "packing-cubes",
+    "legacySlug": "packing-cubes",
+    "name": "Travel Organizer Packing Cubes",
+    "category": "Bags",
+    "description": "Travel Organizer Packing Cubes is a warehouse-selected bags item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00033.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/an-overhead-view-of-a-person-packing-a-suitcase-C-o9HNzQ_rA",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1648737967037-96967e9151b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Surface",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "C-o9HNzQ_rA",
+    "sourceAlt": "an overhead view of a person packing a suitcase",
+    "baseCents": 2200,
+    "compareAtCents": 3400,
+    "badge": "Value pick",
+    "specifications": {
+      "Catalog SKU": "TM-00033",
+      "Category": "Bags"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00034",
+    "slug": "toothbrush-brush-heads",
+    "legacySlug": "toothbrush",
+    "name": "Colorful Toothbrush Brush Heads",
+    "category": "Beauty",
+    "description": "Colorful Toothbrush Brush Heads is a warehouse-selected beauty item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00034.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/white-blue-and-green-toothbrush-with-blue-toothpaste-oZKmP9VdvB0",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1550985543-f1ea83691cd8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "William Warby",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "oZKmP9VdvB0",
+    "sourceAlt": "white, blue, and green toothbrush with blue toothpaste",
+    "baseCents": 990,
+    "compareAtCents": 1490,
+    "badge": "Eco pick",
+    "specifications": {
+      "Catalog SKU": "TM-00034",
+      "Category": "Beauty"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00035",
+    "slug": "pet-feeder",
+    "legacySlug": "pet-feeder",
+    "name": "Automatic Pet Feeder",
+    "category": "Home Appliances",
+    "description": "Automatic Pet Feeder is a warehouse-selected home appliances item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00035.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/a-cat-eats-from-an-automatic-feeder-xdJL1K6uQ0s",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1765110278433-7b0d294a1104?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Quan Jing",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "xdJL1K6uQ0s",
+    "sourceAlt": "A cat eats from an automatic feeder",
+    "baseCents": 7900,
+    "compareAtCents": 10900,
+    "badge": "New",
+    "specifications": {
+      "Catalog SKU": "TM-00035",
+      "Category": "Home Appliances"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  },
+  {
+    "sku": "TM-00036",
+    "slug": "luxury-watch",
+    "legacySlug": "luxury-watch",
+    "name": "Luxury Automatic Watch",
+    "category": "Watches",
+    "description": "Luxury Automatic Watch is a warehouse-selected watches item. Product photography is provided for visual reference.",
+    "imageUrl": "/catalog/photo-00036.jpg",
+    "imageSourceUrl": "https://unsplash.com/photos/a-rose-gold-watch-lies-on-a-textured-surface-0Vzku5LK9wg",
+    "imageSourceImageUrl": "https://images.unsplash.com/photo-1772949399923-64c81662bda1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imagePhotographer": "Suhas Hanjar",
+    "imageLicense": "Unsplash License",
+    "imageLicenseUrl": "https://unsplash.com/license",
+    "sourcePhotoId": "0Vzku5LK9wg",
+    "sourceAlt": "A rose gold watch lies on a textured surface",
+    "baseCents": 799900,
+    "compareAtCents": 850000,
+    "badge": "Premium",
+    "specifications": {
+      "Catalog SKU": "TM-00036",
+      "Category": "Watches"
+    },
+    "variants": {
+      "Color": [
+        "Standard"
+      ],
+      "Size": [
+        "Standard"
+      ]
+    }
+  }
+]

@@ -1,47 +1,132 @@
-import { PrismaClient, Role, AccountStatus } from "@prisma/client";
+import { readFile } from "node:fs/promises";
+import path from "node:path";
+import { AccountStatus, Prisma, PrismaClient, Role } from "@prisma/client";
 import bcrypt from "bcryptjs";
+import { z } from "zod";
 
 const prisma = new PrismaClient();
-const products = [
-  ["Nova X Pro Smartphone", "Electronics", 89900, 109900, "Bestseller", "smartphone"],
-  ["Aero ANC Wireless Headphones", "Electronics", 12900, 19900, "Top rated", "headphones"],
-  ["4K Ultra HD Smart TV 55-inch", "Electronics", 54900, 69900, "Deal", "smart-tv"],
-  ["ProBook 14 Laptop", "Electronics", 129900, 149900, "Premium", "laptop"],
-  ["Mini Portable Bluetooth Speaker", "Electronics", 3900, 5900, "Popular", "speaker"],
-  ["8-in-1 USB-C Hub", "Electronics", 2900, 4900, "Deal", "usb-hub"],
-  ["Mirrorless Creator Camera", "Electronics", 849900, 899900, "Premium", "camera"],
-  ["Wireless Charging Pad", "Electronics", 1500, 2500, "Value pick", "charger"],
-  ["Smart Fitness Watch", "Watches", 8900, 12900, "Bestseller", "watch"],
-  ["Classic Chronograph Watch", "Watches", 18900, 24900, "New", "chronograph"],
-  ["Minimalist Mesh Watch", "Watches", 6900, 9900, "Popular", "mesh-watch"],
-  ["Kids GPS Smart Watch", "Watches", 7900, 10900, "Top rated", "kids-watch"],
-  ["Leather Weekender Duffel", "Bags", 15900, 22900, "Premium", "duffel"],
-  ["Everyday Canvas Backpack", "Bags", 4900, 7900, "Bestseller", "backpack"],
-  ["Crossbody Travel Sling", "Bags", 2900, 4500, "Deal", "sling"],
-  ["Structured Tote Bag", "Bags", 5900, 8900, "New", "tote"],
-  ["Carry-on Spinner Suitcase", "Bags", 19900, 25900, "Top rated", "suitcase"],
-  ["Hydrating Skin Care Set", "Beauty", 3900, 5900, "Popular", "skincare"],
-  ["Vitamin C Brightening Serum", "Beauty", 1800, 2900, "Bestseller", "serum"],
-  ["Professional Hair Dryer", "Beauty", 7900, 10900, "Deal", "hair-dryer"],
-  ["Silk Finish Makeup Kit", "Beauty", 4900, 6900, "New", "makeup"],
-  ["Daily Mineral Sunscreen SPF50", "Beauty", 1500, 2200, "Top rated", "sunscreen"],
-  ["Ceramic Air Fryer 6L", "Home Appliances", 12900, 16900, "Bestseller", "air-fryer"],
-  ["Robot Vacuum with Mapping", "Home Appliances", 39900, 49900, "Premium", "robot-vacuum"],
-  ["Espresso Coffee Machine", "Home Appliances", 24900, 32900, "Popular", "espresso"],
-  ["Quiet Air Purifier", "Home Appliances", 18900, 24900, "Top rated", "air-purifier"],
-  ["Compact Countertop Blender", "Home Appliances", 5900, 8500, "Deal", "blender"],
-  ["Smart LED Desk Lamp", "Home Appliances", 2900, 4200, "Value pick", "desk-lamp"],
-  ["Portable Power Station 2kWh", "Electronics", 850000, 899900, "Premium", "power-station"],
-  ["4K Action Camera Kit", "Electronics", 29900, 37900, "Deal", "action-camera"],
-  ["Premium Noise-isolating Earbuds", "Electronics", 8900, 12900, "Bestseller", "earbuds"],
-  ["Stainless Steel Cookware Set", "Home Appliances", 14900, 19900, "Popular", "cookware"],
-  ["Travel Organizer Packing Cubes", "Bags", 2200, 3400, "Value pick", "packing-cubes"],
-  ["Rechargeable Sonic Toothbrush", "Beauty", 3900, 5500, "Top rated", "toothbrush"],
-  ["Automatic Pet Feeder", "Home Appliances", 7900, 10900, "New", "pet-feeder"],
-  ["Luxury Automatic Watch", "Watches", 799900, 850000, "Premium", "luxury-watch"],
-] as const;
+const featuredProductSchema = z.union([
+  z.tuple([z.string(), z.string(), z.number(), z.number(), z.string(), z.string()]),
+  z.tuple([z.string(), z.string(), z.number(), z.number(), z.string(), z.string(), z.string()]),
+]);
+const catalogEntrySchema = z.object({
+  sku: z.string(),
+  slug: z.string(),
+  legacySlug: z.string().optional(),
+  name: z.string(),
+  category: z.string(),
+  description: z.string(),
+  imageUrl: z.string(),
+  imageSourceUrl: z.string().url(),
+  imageSourceImageUrl: z.string().url(),
+  imagePhotographer: z.string().min(1),
+  imageLicense: z.string(),
+  imageLicenseUrl: z.string().url(),
+  sourcePhotoId: z.string(),
+  sourceAlt: z.string(),
+  baseCents: z.number().int().positive(),
+  compareAtCents: z.number().int().positive(),
+  badge: z.string(),
+  specifications: z.record(z.string(), z.union([z.string(), z.number()])),
+  variants: z.record(z.string(), z.array(z.string())),
+});
+
+async function loadCatalog() {
+  const [manifestContents, featuredContents, photoSourceContents] = await Promise.all([
+    readFile(path.join(process.cwd(), "public", "catalog-manifest.json"), "utf8"),
+    readFile(path.join(process.cwd(), "prisma", "featured-products.json"), "utf8"),
+    readFile(path.join(process.cwd(), "prisma", "photo-sources.json"), "utf8"),
+  ]);
+  const manifest = z.array(catalogEntrySchema).parse(JSON.parse(manifestContents));
+  const featured = z.array(featuredProductSchema).parse(JSON.parse(featuredContents));
+  const photoIds = z.array(z.string().min(1)).parse(JSON.parse(photoSourceContents));
+  if (manifest.length !== featured.length || photoIds.length !== featured.length) {
+    throw new Error(`The photo catalog, featured products, and pinned photo sources must all contain ${featured.length} entries.`);
+  }
+  for (const [index, product] of featured.entries()) {
+    const legacySlug = product[6] || product[5];
+    if (manifest[index]?.slug !== product[5] || manifest[index]?.name !== product[0] ||
+        manifest[index]?.legacySlug !== legacySlug || manifest[index]?.category !== product[1] ||
+        manifest[index]?.sourcePhotoId !== photoIds[index]) {
+      throw new Error(`Catalog manifest does not match the legacy featured product at index ${index + 1}.`);
+    }
+  }
+  return manifest;
+}
+
+function productData(entry: z.infer<typeof catalogEntrySchema>) {
+  return {
+    slug: entry.slug,
+    name: entry.name,
+    category: entry.category,
+    description: entry.description,
+    imageUrl: entry.imageUrl,
+    imageSourceUrl: entry.imageSourceUrl,
+    imagePhotographer: entry.imagePhotographer,
+    imageLicense: entry.imageLicense,
+    baseCents: entry.baseCents,
+    compareAtCents: entry.compareAtCents,
+    badge: entry.badge,
+    specifications: entry.specifications as Prisma.InputJsonObject,
+    variants: entry.variants as Prisma.InputJsonObject,
+  };
+}
+
+async function seedCatalog(manifest: z.infer<typeof catalogEntrySchema>[]) {
+  const featured = z.array(featuredProductSchema).parse(
+    JSON.parse(await readFile(path.join(process.cwd(), "prisma", "featured-products.json"), "utf8")),
+  );
+
+  await prisma.$transaction(async (transaction) => {
+    for (const [index, product] of featured.entries()) {
+      const entry = manifest[index];
+      const previousCatalogSlug = `catalog-${String(index + 1).padStart(5, "0")}`;
+      const [legacyRecords, previous] = await Promise.all([
+        transaction.product.findMany({
+          where: { slug: { in: [product[5], product[6]].filter((slug): slug is string => Boolean(slug)) } },
+          select: { id: true },
+        }),
+        transaction.product.findUnique({ where: { slug: previousCatalogSlug }, select: { id: true } }),
+      ]);
+      const existingRecords = [...legacyRecords, ...(previous ? [previous] : [])];
+      const existingIds = new Set(existingRecords.map((record) => record.id));
+      if (existingIds.size > 1) {
+        throw new Error(`Both legacy and generated catalog records exist for ${entry.sku}; reconcile them before seeding.`);
+      }
+      const existing = existingRecords[0];
+      const data = productData(entry);
+      if (existing) await transaction.product.update({ where: { id: existing.id }, data });
+      else await transaction.product.create({ data });
+    }
+
+    const obsolete = await transaction.product.findMany({
+      where: { slug: { startsWith: "catalog-" } },
+      select: {
+        id: true,
+        slug: true,
+        _count: { select: { imports: true, orders: true, favorites: true, likes: true } },
+      },
+    });
+    const generatedSurplus = obsolete.filter((product) => /^catalog-\d{5}$/.test(product.slug));
+    const referenced = generatedSurplus.filter((product) =>
+      product._count.imports || product._count.orders || product._count.favorites || product._count.likes,
+    );
+    if (referenced.length) {
+      throw new Error(`Cannot remove obsolete generated products with user or order references: ${referenced.map((product) => product.slug).slice(0, 10).join(", ")}.`);
+    }
+    if (generatedSurplus.length) {
+      await transaction.product.deleteMany({ where: { id: { in: generatedSurplus.map((product) => product.id) } } });
+    }
+
+    const catalogCount = await transaction.product.count();
+    if (catalogCount !== manifest.length) {
+      throw new Error(`Expected exactly ${manifest.length} catalog products after seeding; found ${catalogCount}.`);
+    }
+  }, { timeout: 30000 });
+}
 
 async function main() {
+  const manifest = await loadCatalog();
   const passwordHash = await bcrypt.hash("12344321", 12);
   await prisma.user.upsert({
     where: { identifier: "jupiterwhat8@gmail.com" },
@@ -57,33 +142,7 @@ async function main() {
     },
   });
 
-  for (const [index, [name, category, baseCents, compareAtCents, badge, image]] of products.entries()) {
-    await prisma.product.upsert({
-      where: { slug: image },
-      update: {},
-      create: {
-        slug: image,
-        name,
-        category,
-        baseCents,
-        compareAtCents,
-        badge,
-        description: `${name} combines thoughtful design with reliable everyday performance. Carefully selected for quality, value, and easy resale.`,
-        imageUrl: `https://images.unsplash.com/photo-${[
-          "1511707171634-5f897ff02aa9",
-          "1505740420928-5e560c06d30e",
-          "1593359677879-a4bb92f829d1",
-          "1496181133206-80ce9b88a853",
-          "1608043152269-423dbba4e7e1",
-          "1625948515291-69613efd103f",
-          "1516035069371-29a1b244cc32",
-          "1583394838336-acd977736f90",
-        ][index % 8]}?auto=format&fit=crop&w=900&q=85`,
-        specifications: { Material: "Premium quality", Warranty: "12 months", "Ships from": "Verified warehouse" },
-        variants: { Color: ["Black", "White", "Blue"], Size: ["Standard"] },
-      },
-    });
-  }
+  await seedCatalog(manifest);
 
   const tiers = [
     [1, 4999, 8],
@@ -106,7 +165,10 @@ async function main() {
     update: {},
     create: { key: "paymentDetails", value: JSON.stringify({ bankName: "Add payment instructions in Admin Settings", accountName: "", accountNumber: "", qrImageUrl: "" }) },
   });
-  console.log(`Seeded admin and ${products.length} catalog products.`);
+  console.log(`Seeded admin and exactly ${manifest.length} attributed photographic catalog products.`);
 }
 
-main().finally(() => prisma.$disconnect());
+main().catch((error: unknown) => {
+  console.error("Database seed failed:", error);
+  process.exitCode = 1;
+}).finally(() => prisma.$disconnect());
